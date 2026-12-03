@@ -1,6 +1,12 @@
 # Prerequisites
 *.d
 
+# Local VS Code configuration
+.vscode/
+
+# CMake build output
+out/
+
 # Object files
 *.o
 *.ko
